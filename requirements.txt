@@ -1,0 +1,8 @@
+opencv-python
+deepface
+tensorflow
+tf-keras
+numpy
+streamlit
+streamlit-webrtc
+av
